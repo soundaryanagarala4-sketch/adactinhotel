@@ -1,0 +1,12 @@
+<suite name="Adactin Suite">
+<listeners>
+        <listener class-name="Listeners.TestListener"/>
+    </listeners>
+
+    <test name="EndToEnd Test">
+        <classes>
+            <class name="Tests.endtoendtest"/>
+        </classes>
+    </test>
+
+</suite>
